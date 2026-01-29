@@ -22,7 +22,20 @@ const Home = () => {
 
       <div className="mt-12 text-gray-500 text-sm">
         Built with ❤️ using React + MongoDB + Tailwind CSS
+       
       </div>
+      <h2
+  style={{
+    fontSize: "32px",
+    fontWeight: "700",
+    background: "linear-gradient(to right, #ff512f, #dd2476, #24c6dc)",
+    WebkitBackgroundClip: "text",
+    WebkitTextFillColor: "transparent"
+  }}
+>
+  By-Sakir Raza ⭐
+</h2>
+
     </div>
   );
 };
